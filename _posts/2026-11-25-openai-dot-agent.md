@@ -8,8 +8,6 @@ image: https://i.redd.it/z4k3w32d8r3i1.png
 
 ![Illustration accompanying this article](https://i.redd.it/z4k3w32d8r3i1.png)
 
-# OpenAI’s autonomous agent Dot built Midnight Commander for me but wouldn’t let me run any commands in it — at least not willingly…
-
 It turns out that, among other things, Dot gives the user a “juicy” virtual machine: **CPU:** 9 logical processors, Intel Xeon Platinum 8573C.  **RAM:** 9.7 GiB total, 8.8 GiB available. No swap. **Disk:** about 63 GiB total, with about 60 GiB free in the working directory.
 
 There are a few caveats. You can access this virtual machine over VNC (or perhaps another protocol that looks a lot like it), but the trick is that a browser is usually open there and has keyboard focus. So you can ask Dot to open a terminal and run a command—and it will, and you’ll see the terminal window. But if you click inside it and try to type your own command, the system won’t let you. Focus stays on the browser, so anything you type goes there. That’s handy for browser tasks: for example, you can sign in when Dot refuses to continue because it needs you to authenticate with the store. You access Dot’s virtual computer, sign in through the browser yourself, and then the agent uses your cookies to shop.

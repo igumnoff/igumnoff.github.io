@@ -8,8 +8,6 @@ image: /assets/img/posts/hybrid-ai-coding-workflow.png
 
 ![Illustration of a hybrid AI coding workflow, with a cloud model planning and local Qwen implementing and testing a task manager](/assets/img/posts/hybrid-ai-coding-workflow.png)
 
-# The cloud model plans, local Qwen writes: 91% fewer cloud tokens and better-tested code
-
 I gave two OMP sessions the same application development task. In one, GPT-6 Luna did everything itself. In the other, a more capable cloud Luna planned the work and coordinated it, while local Qwen on the GPU wrote the backend and frontend. I wanted to see whether I could entrust a local model with more than just tests, whether it could handle a substantial part of the implementation. In this setup, Qwen became the workhorse for tasks broken down by the cloud model. The hybrid approach cut cloud token usage by 91% and produced more structured, better-tested code. But I had to wait 39 minutes for the final response instead of 18, about 2.1 times longer. These were two separate runs, not a statistical benchmark. The result shows a practical trade-off: the local model handles a large share of the coding, while the cloud model helps bring it to a high-quality finish.
 
 I sent both sessions exactly the same task:
