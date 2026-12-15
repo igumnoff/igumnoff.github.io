@@ -63,4 +63,4 @@ freehand mcp add subagents \
   -- freehand-subagents-mcp
 ```
 
-If you have ideas for improvements or find a bug, feel free to submit a pull request: https://github.com/evgenyigumnov/freehand-subagents-patch
+If you have ideas for improvements or find a bug, feel free to submit a pull request: [FreeHand Subagents MCP](https://github.com/evgenyigumnov/freehand-subagents-patch)
