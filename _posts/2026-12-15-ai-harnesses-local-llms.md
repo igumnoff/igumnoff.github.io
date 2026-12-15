@@ -8,9 +8,6 @@ image: /assets/img/posts/ai-harnesses-local-llms.png
 
 ![Illustration of AI harnesses for local LLMs: Pi, Oh My Pi orchestrator with subagents, and FreeHand subagents MCP server](/assets/img/posts/ai-harnesses-local-llms.png)
 
-# AI Harnesses for Local LLMs: From Pi and Oh My Pi to FreeHand with Subagents
-
-
 As local LLMs are increasingly used for coding, I wanted to share my experience comparing different AI harnesses for this use case. I was surprised to learn that Pi uses only about 4K tokens at the start of a run, compared with 40–50K for Codex or Claude Code. Unfortunately, Pi did not work well with local LLMs, which often crash or get stuck in loops. Even after installing plugins and extensions to handle all the errors, I couldn't get Pi with a local LLM configured to reliably finish tasks instead of stopping halfway because of an error. Ideally, I'd like to start a task before going to lunch and just check the result afterward.
 
 Then I discovered Oh My Pi (OMP), which handles local models and their errors well. Out of the box, though, it used about 15K tokens of context. After disabling everything I could in its config, I brought that down to 7.5K tokens. Honestly, it's a fantastic product: subagent support and a lot more come built in. OMP left a very positive impression on me, especially compared with vanilla Pi, which seems to have become a legacy project.
