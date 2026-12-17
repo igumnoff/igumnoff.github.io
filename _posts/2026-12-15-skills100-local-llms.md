@@ -72,5 +72,5 @@ In total, that makes 18 skills. Here’s the list:
 | verification-before-completion | Chooses and runs the full check relevant to the change. Records the exact output and exit code, investigates failures, and reruns checks after fixes. Reports the commands, results, and remaining gaps without claiming checks that weren’t run. |
 | writing-plans | Clarifies the goal, acceptance criteria, constraints, and important unknowns. Studies the source code, tests, configuration, and available commands to create ordered steps with files and checks. Verifies that links, commands, dependencies, and steps are supported and that no requirements are left uncovered. |
 
-The skills are collected here: https://github.com/evgenyigumnov/skills100
+The skills are collected here: [github.com/evgenyigumnov/skills100](https://github.com/evgenyigumnov/skills100)
 
